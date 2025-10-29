@@ -1,0 +1,15 @@
+.navlink {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.navlink:hover {
+  color: #ff8c00;
+}
+
+.navlink-active {
+  color: #ff8c00;
+  font-weight: 700;
+  border-bottom: 2px solid #ff8c00;
+}
